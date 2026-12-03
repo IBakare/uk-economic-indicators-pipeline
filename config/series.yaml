@@ -1,0 +1,9 @@
+series:
+  - id: D7G7
+    name: CPI annual rate, all items
+    source: ONS
+    topic: economy/inflationandpriceindices
+    dataset: mm23
+    frequency: monthly
+    unit: "%"
+  # Add MGSX, KAB9 and others here. Copy the topic and dataset from each series page address.
